@@ -416,6 +416,16 @@ p:last-child { margin-bottom: 0; }
 .cta-band p { color: var(--color-on-primary-soft); max-width: 640px; margin: 0 auto 26px; }
 .cta-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 
+/* ---------- About photo split ---------- */
+.about-split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.about-split-photo { margin-bottom: 36px; }
+.about-photo { margin: 0; }
+.about-photo img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 3px solid var(--color-mid); box-shadow: var(--shadow); }
+.about-photo figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--color-muted); text-align: center; }
+.about-facts { margin: 18px 0 24px; }
+.about-facts li { position: relative; padding-left: 22px; margin-bottom: 10px; }
+.about-facts li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 9px; height: 9px; border-radius: 50%; background: var(--color-accent); }
+
 /* ---------- Footer ---------- */
 .site-footer { background: var(--color-primary-deep); color: var(--color-on-primary-soft); }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1.3fr 1fr 0.9fr; gap: 36px; padding: 56px 0 40px; }
@@ -424,8 +434,8 @@ p:last-child { margin-bottom: 0; }
 .footer-links li { margin-bottom: 9px; }
 .footer-links a { color: var(--color-on-primary-soft); font-size: 0.95rem; }
 .footer-links a:hover { color: var(--color-mid); }
-.footer-logo { display: inline-flex; align-items: center; justify-content: center; width: 78px; height: 78px; border-radius: 50%; background: var(--color-bg); padding: 8px; margin-bottom: 16px; box-shadow: var(--shadow); }
-.footer-logo img { width: 100%; height: 100%; object-fit: contain; }
+.footer-logo { display: inline-block; width: 156px; border-radius: var(--radius); background: var(--color-bg); border: 1px solid rgba(var(--color-mid-rgb), 0.55); padding: 10px 14px; margin-bottom: 16px; box-shadow: var(--shadow-sm); }
+.footer-logo img { width: 100%; height: auto; display: block; }
 .footer-links-split { display: flex; gap: 22px; align-items: stretch; }
 .footer-links-split .footer-links { flex: 1; min-width: 0; }
 .footer-links-split .footer-links li:last-child { margin-bottom: 0; }
@@ -492,7 +502,7 @@ p:last-child { margin-bottom: 0; }
   .hero h1 { font-size: 2rem; }
   .page-hero h1 { font-size: 1.8rem; }
   .hero-bismillah { font-size: 1.25rem; }
-  .grid-2, .grid-3, .class-grid, .gallery-grid, .dl-grid, .contact-grid, .two-col { grid-template-columns: 1fr; }
+  .grid-2, .grid-3, .class-grid, .gallery-grid, .dl-grid, .contact-grid, .two-col, .about-split { grid-template-columns: 1fr; }
   .subject-grid { grid-template-columns: 1fr; }
   .branch-grid { grid-template-columns: 1fr; }
   .dept-facts { grid-template-columns: 1fr; }
